@@ -1,0 +1,16 @@
+.link {
+  text-decoration: none;
+  color: black;
+}
+
+.card {
+  display: flex;
+  gap: 20px;
+  border: 1px solid black;
+  padding: 16px;
+  margin-top: 16px;
+}
+
+.card img {
+  width: 120px;
+}
